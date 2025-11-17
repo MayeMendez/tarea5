@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "670077322414",
+    "project_id": "tarea5-mayerli",
+    "storage_bucket": "tarea5-mayerli.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:670077322414:android:6208cf0461717f4caed93f",
+        "android_client_info": {
+          "package_name": "com.example.tarea5"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD1M3_1DxY53W5xE0OGaOZbhq42FGJTKl8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
